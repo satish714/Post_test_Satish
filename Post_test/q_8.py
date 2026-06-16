@@ -1,0 +1,22 @@
+f = open("employees.txt", "w")
+f.write("Ram - 20000\n")
+f.write("Shyam - 25000\n")
+f.write("Mohan - 30000\n")
+f.write("Sita - 28000\n")
+f.write("Gita - 35000\n")
+f.close()
+
+f = open("employees.txt", "r")
+print("Employee Records:")
+print(f.read())
+f.close()
+
+f = open("employees.txt", "a")
+f.write("Ravi - 40000\n")
+f.write("Pooja - 32000\n")
+f.close()
+
+f = open("employees.txt", "r")
+print("Updated Records:")
+print(f.read())
+f.close()

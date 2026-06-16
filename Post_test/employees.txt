@@ -1,0 +1,7 @@
+Ram - 20000
+Shyam - 25000
+Mohan - 30000
+Sita - 28000
+Gita - 35000
+Ravi - 40000
+Pooja - 32000
